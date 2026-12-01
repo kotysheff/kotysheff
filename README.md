@@ -1,118 +1,161 @@
-<sub><code>kotysheff / README.md</code></sub>
-
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/rain.png">
-  <img src="assets/profile/rain.gif" width="780" height="202" alt="Монохромный кадр манги: дождь над крышами, провода и юноша в профиль">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train/platform.png">
+  <img src="assets/last-train/platform.gif" width="780" alt="Поезд подходит к ночной японской станции. На перроне ждёт парень в тёмном пальто.">
 </picture>
 
-<h1>
+<h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/intro-dark.svg">
-    <img src="assets/profile/intro-light.svg" width="550" height="101" alt="Привет, я kotysheff. Тесты, Java, 3D и композитинг">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/wordmark-dark.svg">
+    <img src="assets/last-train/wordmark-light.svg" width="320" height="74" alt="kotysheff">
   </picture>
 </h1>
 
-## `$ whoami`
+<p align="center"><a href="https://t.me/kotysheff"><img src="assets/last-train/personal.svg" width="127" height="40" alt="Telegram — @kotysheff"></a></p>
+
+<p align="center">
+  <img src="assets/last-train/board.svg" width="290" height="15" alt="">
+</p>
+
+## `$ whoami` <img src="assets/last-train/arrival.svg" width="35" height="15" alt="">
 
 <picture>
-  <source media="(max-width: 719px)" srcset="assets/profile/empty.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/desk.png">
-  <img align="right" src="assets/profile/desk.gif" alt="">
+  <source media="(max-width: 719px)" srcset="assets/last-train/empty.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train/shelter.png">
+  <img align="right" src="assets/last-train/shelter.gif" alt="">
 </picture>
 
-Я работаю в QA. Люблю момент, когда из «иногда ломается» получается короткая и понятная последовательность шагов. Сейчас учу **Java** для автоматизации: хочу увереннее писать тесты и лучше понимать код, который проверяю.
+Привет! Меня зовут kotysheff
 
-В свободное время переключаюсь на 3D. Собираю сцены в Houdini, а кадры довожу в Nuke. Мне нравится нодовый подход: можно вернуться к любому шагу и посмотреть, как он повлиял на кадр.
+Изучаю программирование, в основном Java и Python. В свободное время занимаюсь компьютерной графикой, собираю что-нибудь в Houdini, композю в Nuke и иногда монтирую видео
 
-Из этих двух интересов вырос **ScryX**. Это прототип просмотрщика рендеров, в котором я пробую автоматизировать часть технических проверок.
+Потихоньку осваиваю новые технологии и пытаюсь воплощать свои идеи в небольших проектах. Сейчас один из основных — ScryX, инструмент для проверки рендеров
 
 <div align="center">
   <picture>
-    <source media="(min-width: 720px)" srcset="assets/profile/empty.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/desk.png">
-    <img src="assets/profile/desk.gif" alt="">
+    <source media="(min-width: 720px)" srcset="assets/last-train/empty.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train/shelter.png">
+    <img src="assets/last-train/shelter.gif" alt="">
   </picture>
   <br clear="right">
 </div>
 
 ## `$ toolkit`
 
-**Использую**
+**Знаю на хорошем уровне**
 
-<p>
-  <img src="assets/profile/tool-python.svg" width="43" height="43" alt="Python" title="Python">
-  <img src="assets/profile/tool-git.svg" width="43" height="43" alt="Git" title="Git">
-  <img src="assets/profile/tool-github.svg" width="43" height="43" alt="GitHub" title="GitHub">
-  <img src="assets/profile/tool-postman.svg" width="43" height="43" alt="Postman" title="Postman">
-  <img src="assets/profile/tool-houdini.svg" width="43" height="43" alt="Houdini" title="Houdini">
-  <img src="assets/profile/tool-nuke.svg" width="43" height="43" alt="Nuke" title="Nuke">
+<p align="center">
+  <img src="assets/last-train/tech/houdini.svg" width="72" height="62" alt="Houdini" title="Houdini">
+  <img src="assets/last-train/tech/nuke.svg" width="72" height="62" alt="Nuke" title="Nuke">
+  <img src="assets/last-train/tech/postman.svg" width="72" height="62" alt="Postman" title="Postman">
+  <img src="assets/last-train/tech/python.svg" width="72" height="62" alt="Python" title="Python">
+  <img src="assets/last-train/tech/sql.svg" width="72" height="62" alt="SQL" title="SQL">
+  <img src="assets/last-train/tech/git.svg" width="72" height="62" alt="Git" title="Git">
+  <img src="assets/last-train/tech/github.svg" width="72" height="62" alt="GitHub" title="GitHub">
 </p>
 
-**Изучаю и практикую**
+**Знаю на базовом уровне**
 
-<p>
-  <img src="assets/profile/tool-java.svg" width="43" height="43" alt="Java" title="Java">
-  <img src="assets/profile/tool-sql.svg" width="43" height="43" alt="SQL" title="SQL">
-  <img src="assets/profile/tool-postgresql.svg" width="43" height="43" alt="PostgreSQL" title="PostgreSQL">
-  <img src="assets/profile/tool-linux.png" width="43" height="43" alt="Linux" title="Linux">
+<p align="center">
+  <img src="assets/last-train/tech/cplusplus.svg" width="72" height="62" alt="C++" title="C++">
+  <img src="assets/last-train/tech/qt.svg" width="72" height="62" alt="Qt" title="Qt">
+  <img src="assets/last-train/tech/mysql.svg" width="72" height="62" alt="MySQL" title="MySQL">
+  <img src="assets/last-train/tech/sqlite.svg" width="72" height="62" alt="SQLite" title="SQLite">
+  <img src="assets/last-train/tech/githubactions.svg" width="72" height="62" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/last-train/tech/aiogram.svg" width="72" height="62" alt="aiogram" title="aiogram">
+  <img src="assets/last-train/tech/newman.svg" width="72" height="62" alt="Newman" title="Newman">
+  <img src="assets/last-train/tech/cmake.svg" width="72" height="62" alt="CMake" title="CMake">
+  <img src="assets/last-train/tech/cloudflare.svg" width="72" height="62" alt="Cloudflare" title="Cloudflare">
+  <img src="assets/last-train/tech/numpy.svg" width="72" height="62" alt="NumPy" title="NumPy">
+  <img src="assets/last-train/tech/pytest.svg" width="72" height="62" alt="pytest" title="pytest">
 </p>
 
-Сейчас в фокусе **Java**. Дальше — Spring Boot.
+**Сейчас учу**
 
-## `$ projects` <img src="assets/profile/channel.svg" width="93" height="14" alt="">
-
-### [`./ScryX`](https://github.com/kotysheff/ScryX)
-
-> **CG/VFX · прототип**<br>
-> Просмотр последовательностей рендеров и эксперименты с автоматическими проверками кадров.
-
-### [`./restful-booker-api-tests`](https://github.com/kotysheff/restful-booker-api-tests)
-
-> **QA · Postman / Newman**<br>
-> Практика тестирования REST API с коллекцией запросов и отчётом по найденным дефектам.
-
-### [`./DocValidator`](https://github.com/kotysheff/doc_validator)
-
-> **Python · CLI и GUI**<br>
-> Проверяет, всё ли на месте в папке с документами, по правилам из JSON.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/monitor.png">
-  <img src="assets/profile/monitor.gif" width="117" alt="Маленький манга-кадр: на старом мониторе медленно движется строка развёртки">
-</picture>
-
-## `$ activity`
-
-**197 вкладов за 12 месяцев** · 36 активных дней · [снимок на 1 декабря 2026](https://github.com/kotysheff)
-
-<p>
-  <a href="https://github.com/kotysheff?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkotysheff&amp;query=%24.public_repos&amp;label=%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B5%D0%BF%D0%BE&amp;labelColor=252525&amp;color=555555&amp;style=flat-square&amp;logo=github&amp;logoColor=efefef" height="23" alt="Число публичных репозиториев GitHub"></a>
-  <a href="https://github.com/kotysheff?tab=followers"><img src="https://img.shields.io/github/followers/kotysheff?label=%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%87%D0%B8%D0%BA%D0%B8&amp;labelColor=252525&amp;color=555555&amp;style=flat-square" height="23" alt="Число подписчиков GitHub"></a>
+<p align="center">
+  <img src="assets/last-train/tech/java.svg" width="72" height="62" alt="Java" title="Java">
+  <img src="assets/last-train/tech/postgresql.svg" width="72" height="62" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/last-train/tech/linux.svg" width="72" height="62" alt="Linux" title="Linux">
+  <img src="assets/last-train/tech/dbeaver.svg" width="72" height="62" alt="DBeaver" title="DBeaver">
+  <img src="assets/last-train/tech/docker.svg" width="72" height="62" alt="Docker" title="Docker">
+  <img src="assets/last-train/tech/kubernetes.svg" width="72" height="62" alt="Kubernetes" title="Kubernetes">
+  <img src="assets/last-train/tech/redis.svg" width="72" height="62" alt="Redis" title="Redis">
+  <img src="assets/last-train/tech/kafka.svg" width="72" height="62" alt="Apache Kafka" title="Apache Kafka">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kotysheff&amp;bg_color=101010&amp;color=cacaca&amp;line=cacaca&amp;point=eeeeee&amp;area=true&amp;area_color=555555&amp;hide_border=true&amp;hide_title=true&amp;days=28">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kotysheff&amp;bg_color=f6f6f6&amp;color=333333&amp;line=4c4c4c&amp;point=111111&amp;area=true&amp;area_color=bbbbbb&amp;hide_border=true&amp;hide_title=true&amp;days=28" width="620" alt="График активности kotysheff на GitHub за последние 28 дней">
-</picture>
+## `$ projects` <img src="assets/last-train/signal.svg" width="53" height="15" alt="">
 
-## `$ connect`
-
-<p>
-  <a href="https://t.me/kotysheff"><img src="assets/profile/connect-telegram-personal.svg" width="49" height="49" alt=""> Личный Telegram</a>
-  ·
-  <a href="https://t.me/kotysheff_blog"><img src="assets/profile/connect-telegram-channel.svg" width="49" height="49" alt=""> Канал</a>
+<p align="center">
+  <a href="https://github.com/kotysheff/ScryX"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/ScryX-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/ScryX-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/ScryX-dark.svg">
+      <img src="assets/last-train/cards/ScryX-light.svg" width="100%" alt="ScryX. Прототип просмотра CG/VFX-последовательностей и проверки кадров. Python, PySide6, OpenImageIO, NumPy.">
+    </picture></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/night.png">
-    <img src="assets/profile/night.gif" width="160" alt="Ночное окно в каплях дождя, в доме напротив горит свет">
-  </picture>
+  <a href="https://github.com/kotysheff/restful-booker-api-tests"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/restful-booker-api-tests-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/restful-booker-api-tests-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/restful-booker-api-tests-dark.svg">
+      <img src="assets/last-train/cards/restful-booker-api-tests-light.svg" width="48%" alt="Restful Booker. Практика тестирования REST API и отчёт по дефектам. Postman, Newman, GitHub Actions.">
+    </picture></a>
+  <a href="https://github.com/kotysheff/doc_validator"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/doc_validator-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/doc_validator-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/doc_validator-dark.svg">
+      <img src="assets/last-train/cards/doc_validator-light.svg" width="48%" alt="DocValidator. Утилита для проверки папки по заданным правилам. Python, tkinter, pytest.">
+    </picture></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/end-dark.svg">
-  <img src="assets/profile/end-light.svg" width="780" height="10" alt="">
-</picture>
+<p align="center">
+  <a href="https://github.com/kotysheff/booking-bot"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/booking-bot-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/booking-bot-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/booking-bot-dark.svg">
+      <img src="assets/last-train/cards/booking-bot-light.svg" width="48%" alt="Booking Bot. Telegram-бот для записи на услуги и напоминаний. Python, aiogram, SQLite.">
+    </picture></a>
+  <a href="https://github.com/kotysheff/travelwisebot"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/travelwisebot-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/travelwisebot-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/travelwisebot-dark.svg">
+      <img src="assets/last-train/cards/travelwisebot-light.svg" width="48%" alt="TravelWise. Telegram-бот для планирования поездок и получения прогноза погоды. Python, aiogram, SQLite.">
+    </picture></a>
+</p>
 
-<sub><code>Конец передачи</code></sub>
+<p align="center">
+  <a href="https://github.com/kotysheff/qt-3d-studio-orders"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/qt-3d-studio-orders-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/qt-3d-studio-orders-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/qt-3d-studio-orders-dark.svg">
+      <img src="assets/last-train/cards/qt-3d-studio-orders-light.svg" width="48%" alt="3D Studio Orders. Учебное приложение для учёта заказов 3D-студии. C++, Qt Widgets, CMake.">
+    </picture></a>
+  <a href="https://github.com/kotysheff/loglens-cli"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/loglens-cli-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/loglens-cli-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/loglens-cli-dark.svg">
+      <img src="assets/last-train/cards/loglens-cli-light.svg" width="48%" alt="LogLens. В разработке. Модели логов, валидация и тесты. Python, pytest.">
+    </picture></a>
+</p>
+
+## `$ activity`
+
+<a href="https://github.com/kotysheff">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://contribkit.app/user/kotysheff.svg?palette=tokyonight&amp;shape=square&amp;background=transparent">
+    <img src="https://ghchart.rshah.org/596985/kotysheff" width="663" alt="Календарь активности GitHub за последние 12 месяцев. Цвет клетки показывает интенсивность вкладов за день.">
+  </picture>
+</a>
+
+## `$ stats`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/stats/languages-dark.svg">
+    <img src="assets/last-train/stats/languages-light.svg" width="344" height="164" alt="Языки в публичных проектах по объёму кода, без HTML-отчётов">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/stats/overview-dark.svg">
+    <img src="assets/last-train/stats/overview-light.svg" width="344" height="164" alt="GitHub: число публичных проектов, звёзд и публичных коммитов за 12 месяцев">
+  </picture>
+</p>

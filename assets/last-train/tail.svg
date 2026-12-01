@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="13" viewBox="0 0 103 13">
+  <style>
+    .light { animation:fade 4.6s ease infinite } .light:nth-of-type(2){animation-delay:.19s}
+    @keyframes fade {0%,100%{opacity:.42} 52%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.light{animation:none}}
+  </style>
+  <path d="M0 6.5h31m41 0h31" stroke="#858a99" opacity=".48"/>
+  <circle class="light" fill="#d8756a" cx="47" cy="6.5" r="2.5"/><circle class="light" fill="#d8756a" cx="56" cy="6.5" r="2.5"/>
+</svg>

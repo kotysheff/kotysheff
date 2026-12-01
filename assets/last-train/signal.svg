@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="53" height="15" viewBox="0 0 53 15">
+  <style>
+    .marker { animation: roll 5.2s steps(5,end) infinite }
+    @keyframes roll {0%,10%{transform:translateX(0);opacity:.2} 20%,75%{opacity:1} 90%,100%{transform:translateX(34px);opacity:.2}}
+    @media(prefers-reduced-motion:reduce){.marker{animation:none}}
+  </style>
+  <path d="M2 7.5h47" stroke="#8d91a9" stroke-dasharray="3 4"/>
+  <rect class="marker" x="4" y="5" width="5" height="5" fill="#bf9d72"/>
+</svg>

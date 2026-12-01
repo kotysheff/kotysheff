@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="190" viewBox="0 0 165 190">
+<rect x="1" y="1" width="163" height="188" rx="9" fill="#f8f9fc" stroke="#b7c1d1"/>
+<path d="M12 1h34" stroke="#d8ad78" stroke-width="2"/>
+<rect x="12" y="12" width="31" height="31" rx="6" fill="#e8edf5"/>
+<g transform="translate(17.0 17.0) scale(.875)" stroke="#445d80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 5h18v14H3zM7 10l3 2-3 2m6 0h4"/></g>
+<text x="48" y="30" fill="#4b5369" font-family="system-ui,sans-serif" font-size="9.3" font-weight="630">Практика</text>
+<text x="12" y="65" fill="#202a3a" font-family="system-ui,sans-serif" font-size="16" font-weight="740">Restful Booker</text>
+<text x="12" y="86" fill="#43536a" font-family="system-ui,sans-serif" font-size="14" font-weight="400">Тесты REST API</text>
+<text x="12" y="102" fill="#43536a" font-family="system-ui,sans-serif" font-size="14" font-weight="400">и отчёт по дефектам</text>
+<rect x="12" y="113" width="62" height="17" rx="4" fill="#dce8f8"/><text x="19" y="124.7" fill="#202a3a" font-family="ui-monospace,Menlo,monospace" font-size="11.3" font-weight="550">Postman</text><rect x="79" y="113" width="55" height="17" rx="4" fill="#ece4f8"/><text x="86" y="124.7" fill="#202a3a" font-family="ui-monospace,Menlo,monospace" font-size="11.3" font-weight="550">Newman</text><rect x="12" y="135" width="110" height="17" rx="4" fill="#d9eee8"/><text x="19" y="146.7" fill="#202a3a" font-family="ui-monospace,Menlo,monospace" font-size="11.3" font-weight="550">GitHub Actions</text>
+<path d="M141 172l7-7m-7 0h7v7" fill="none" stroke="#4b5369" stroke-width="1.2"/>
+</svg>

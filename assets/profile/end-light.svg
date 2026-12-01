@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="10" viewBox="0 0 780 10">
+<style>
+.dot { animation: pulse 3.6s ease infinite }
+.dot:nth-of-type(2) { animation-delay: .32s } .dot:nth-of-type(3) { animation-delay: .64s }
+@keyframes pulse { 0%,100% { opacity: .33 } 42% { opacity: .88 } }
+@media (prefers-reduced-motion: reduce) { .dot { animation: none } }
+</style>
+<path d="M0 5H353m74 0h353" stroke="#555555" opacity=".28"/>
+<g fill="#202020"><rect class="dot" x="373" y="2" width="6" height="6"/><rect class="dot" x="387" y="2" width="6" height="6"/><rect class="dot" x="401" y="2" width="6" height="6"/></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="164" viewBox="0 0 344 164">
+<title>Языки в проектах</title>
+<rect x="1" y="1" width="342" height="162" rx="9" fill="#f8f9fc" stroke="#b7c1d1"/>
+<path d="M14 1h48" stroke="#8a6041" stroke-width="2"/>
+<text x="18" y="30" text-anchor="start" fill="#202a3a" font-family="system-ui,sans-serif" font-size="17" font-weight="720">Языки в проектах</text>
+<text x="18" y="55" text-anchor="start" fill="#202a3a" font-family="system-ui,sans-serif" font-size="12" font-weight="620">Python</text>
+<text x="326" y="55" text-anchor="end" fill="#43536a" font-family="system-ui,sans-serif" font-size="11" font-weight="550">80,5%</text>
+<rect x="18" y="60" width="308" height="4" rx="2" fill="#e8edf5"/>
+<rect x="18" y="60" width="247.9" height="4" rx="2" fill="#567cae"/>
+<text x="18" y="81" text-anchor="start" fill="#202a3a" font-family="system-ui,sans-serif" font-size="12" font-weight="620">C++</text>
+<text x="326" y="81" text-anchor="end" fill="#43536a" font-family="system-ui,sans-serif" font-size="11" font-weight="550">17,7%</text>
+<rect x="18" y="86" width="308" height="4" rx="2" fill="#e8edf5"/>
+<rect x="18" y="86" width="54.5" height="4" rx="2" fill="#7768a6"/>
+<text x="18" y="107" text-anchor="start" fill="#202a3a" font-family="system-ui,sans-serif" font-size="12" font-weight="620">QML</text>
+<text x="326" y="107" text-anchor="end" fill="#43536a" font-family="system-ui,sans-serif" font-size="11" font-weight="550">1,2%</text>
+<rect x="18" y="112" width="308" height="4" rx="2" fill="#e8edf5"/>
+<rect x="18" y="112" width="3.6" height="4" rx="2" fill="#48796b"/>
+<text x="18" y="144" text-anchor="start" fill="#43536a" font-family="system-ui,sans-serif" font-size="10" font-weight="450">По объёму кода · без HTML-отчётов</text>
+</svg>

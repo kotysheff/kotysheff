@@ -1,95 +1,161 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train/platform.png">
+  <img src="assets/last-train/platform.gif" width="780" alt="Поезд подходит к ночной японской станции. На перроне ждёт парень в тёмном пальто.">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:6366f1,100:8b5cf6&height=200&section=header&text=kotysheff&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=QA%20·%20Telegram-боты%20·%20Java%20·%203D/CG&descAlignY=58&descSize=18" width="100%"/>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/wordmark-dark.svg">
+    <img src="assets/last-train/wordmark-light.svg" width="320" height="74" alt="kotysheff">
+  </picture>
+</h1>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=560&lines=Тестирую+то%2C+что+другие+написали;Пишу+Telegram-ботов+для+бизнеса;Учу+Java+и+Spring;Разрабатываю+ScryX" alt="Typing SVG" /></a>
+<p align="center"><a href="https://t.me/kotysheff"><img src="assets/last-train/personal.svg" width="127" height="40" alt="Telegram — @kotysheff"></a></p>
 
-<a href="https://t.me/kotysheff"><img src="https://img.shields.io/badge/Telegram-@kotysheff-6366f1?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<p align="center">
+  <img src="assets/last-train/board.svg" width="290" height="15" alt="">
+</p>
 
-</div>
+## `$ whoami` <img src="assets/last-train/arrival.svg" width="35" height="15" alt="">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
+<picture>
+  <source media="(max-width: 719px)" srcset="assets/last-train/empty.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train/shelter.png">
+  <img align="right" src="assets/last-train/shelter.gif" alt="">
+</picture>
 
-## 💠 Обо мне
+Привет! Меня зовут kotysheff
 
-- 🧪 Занимаюсь тестированием: ручным и API, двигаюсь в автоматизацию
-- ☕ Учу **Java** и **Spring Boot**
-- 🔭 Разрабатываю **ScryX**, приложение для ревью и проверки рендеров и медиа
-- 🤖 Делаю Telegram-ботов для малого бизнеса
-- 🎬 Работаю с 3D и композитингом в Houdini и Nuke
+Изучаю программирование, в основном Java и Python. В свободное время занимаюсь компьютерной графикой, собираю что-нибудь в Houdini, композю в Nuke и иногда монтирую видео
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
-
-## 🧪 QA
-
-| Проект | Что внутри |
-|---|---|
-| [**restful-booker-api-tests**](https://github.com/kotysheff/restful-booker-api-tests) | API-тесты в Postman/Newman, CI на GitHub Actions, отчёты на GitHub Pages |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
-
-## 🤖 Telegram-боты для бизнеса
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [📨 lead-bot](https://github.com/kotysheff/lead-bot)
-Приём заявок от клиентов: пошаговый сценарий, уведомления владельцу, автоматическая запись в Google Таблицу.
-
-![Python](https://img.shields.io/badge/Python-3b82f6?style=flat-square&logo=python&logoColor=white)
-![aiogram](https://img.shields.io/badge/aiogram_3-6366f1?style=flat-square&logo=telegram&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-8b5cf6?style=flat-square&logo=googlesheets&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [✂️ booking-bot](https://github.com/kotysheff/booking-bot)
-Онлайн-запись на услуги: мастера, свободные слоты, защита от двойной записи, напоминания клиентам.
-
-![Python](https://img.shields.io/badge/Python-3b82f6?style=flat-square&logo=python&logoColor=white)
-![aiogram](https://img.shields.io/badge/aiogram_3-6366f1?style=flat-square&logo=telegram&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-8b5cf6?style=flat-square&logo=databricks&logoColor=white)
-
-</td>
-</tr>
-</table>
+Потихоньку осваиваю новые технологии и пытаюсь воплощать свои идеи в небольших проектах. Сейчас один из основных — ScryX, инструмент для проверки рендеров
 
 <div align="center">
-
-**Нужен бот для бизнеса?** 👉 [Напишите мне в Telegram](https://t.me/kotysheff)
-
+  <picture>
+    <source media="(min-width: 720px)" srcset="assets/last-train/empty.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train/shelter.png">
+    <img src="assets/last-train/shelter.gif" alt="">
+  </picture>
+  <br clear="right">
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
+## `$ toolkit`
 
-## 🛠 Другие проекты
-
-- 🔭 **ScryX** (в разработке): ревью и QC рендеров и медиа
-- [**DocValidator**](https://github.com/kotysheff/DocValidator): CLI-проверка структуры документов по JSON-требованиям
-- [**LogLens**](https://github.com/kotysheff/LogLens): CLI-анализ логов
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
-
-## ⚙️ Стек
+**Знаю на хорошем уровне**
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,py,cpp,mysql,git,github,linux,bash,postman,md&perline=11" />
+  <img src="assets/last-train/tech/houdini.svg" width="72" height="62" alt="Houdini" title="Houdini">
+  <img src="assets/last-train/tech/nuke.svg" width="72" height="62" alt="Nuke" title="Nuke">
+  <img src="assets/last-train/tech/postman.svg" width="72" height="62" alt="Postman" title="Postman">
+  <img src="assets/last-train/tech/python.svg" width="72" height="62" alt="Python" title="Python">
+  <img src="assets/last-train/tech/sql.svg" width="72" height="62" alt="SQL" title="SQL">
+  <img src="assets/last-train/tech/git.svg" width="72" height="62" alt="Git" title="Git">
+  <img src="assets/last-train/tech/github.svg" width="72" height="62" alt="GitHub" title="GitHub">
+</p>
+
+**Знаю на базовом уровне**
+
+<p align="center">
+  <img src="assets/last-train/tech/cplusplus.svg" width="72" height="62" alt="C++" title="C++">
+  <img src="assets/last-train/tech/qt.svg" width="72" height="62" alt="Qt" title="Qt">
+  <img src="assets/last-train/tech/mysql.svg" width="72" height="62" alt="MySQL" title="MySQL">
+  <img src="assets/last-train/tech/sqlite.svg" width="72" height="62" alt="SQLite" title="SQLite">
+  <img src="assets/last-train/tech/githubactions.svg" width="72" height="62" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/last-train/tech/aiogram.svg" width="72" height="62" alt="aiogram" title="aiogram">
+  <img src="assets/last-train/tech/newman.svg" width="72" height="62" alt="Newman" title="Newman">
+  <img src="assets/last-train/tech/cmake.svg" width="72" height="62" alt="CMake" title="CMake">
+  <img src="assets/last-train/tech/cloudflare.svg" width="72" height="62" alt="Cloudflare" title="Cloudflare">
+  <img src="assets/last-train/tech/numpy.svg" width="72" height="62" alt="NumPy" title="NumPy">
+  <img src="assets/last-train/tech/pytest.svg" width="72" height="62" alt="pytest" title="pytest">
+</p>
+
+**Сейчас учу**
+
+<p align="center">
+  <img src="assets/last-train/tech/java.svg" width="72" height="62" alt="Java" title="Java">
+  <img src="assets/last-train/tech/postgresql.svg" width="72" height="62" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/last-train/tech/linux.svg" width="72" height="62" alt="Linux" title="Linux">
+  <img src="assets/last-train/tech/dbeaver.svg" width="72" height="62" alt="DBeaver" title="DBeaver">
+  <img src="assets/last-train/tech/docker.svg" width="72" height="62" alt="Docker" title="Docker">
+  <img src="assets/last-train/tech/kubernetes.svg" width="72" height="62" alt="Kubernetes" title="Kubernetes">
+  <img src="assets/last-train/tech/redis.svg" width="72" height="62" alt="Redis" title="Redis">
+  <img src="assets/last-train/tech/kafka.svg" width="72" height="62" alt="Apache Kafka" title="Apache Kafka">
+</p>
+
+## `$ projects` <img src="assets/last-train/signal.svg" width="53" height="15" alt="">
+
+<p align="center">
+  <a href="https://github.com/kotysheff/ScryX"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/ScryX-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/ScryX-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/ScryX-dark.svg">
+      <img src="assets/last-train/cards/ScryX-light.svg" width="100%" alt="ScryX. Прототип просмотра CG/VFX-последовательностей и проверки кадров. Python, PySide6, OpenImageIO, NumPy.">
+    </picture></a>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Houdini-6366f1?style=for-the-badge&logo=houdini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nuke-7c3aed?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/DaVinci_Resolve-3b82f6?style=for-the-badge&logo=davinciresolve&logoColor=white"/>
+  <a href="https://github.com/kotysheff/restful-booker-api-tests"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/restful-booker-api-tests-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/restful-booker-api-tests-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/restful-booker-api-tests-dark.svg">
+      <img src="assets/last-train/cards/restful-booker-api-tests-light.svg" width="48%" alt="Restful Booker. Практика тестирования REST API и отчёт по дефектам. Postman, Newman, GitHub Actions.">
+    </picture></a>
+  <a href="https://github.com/kotysheff/doc_validator"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/doc_validator-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/doc_validator-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/doc_validator-dark.svg">
+      <img src="assets/last-train/cards/doc_validator-light.svg" width="48%" alt="DocValidator. Утилита для проверки папки по заданным правилам. Python, tkinter, pytest.">
+    </picture></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
-
-## 📊 Статистика
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kotysheff&show_icons=true&locale=ru&bg_color=0d1117&title_color=8b5cf6&icon_color=60a5fa&text_color=c7d2fe&border_color=6366f1&border_radius=14" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kotysheff&layout=compact&locale=ru&bg_color=0d1117&title_color=8b5cf6&text_color=c7d2fe&border_color=6366f1&border_radius=14" />
+  <a href="https://github.com/kotysheff/booking-bot"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/booking-bot-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/booking-bot-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/booking-bot-dark.svg">
+      <img src="assets/last-train/cards/booking-bot-light.svg" width="48%" alt="Booking Bot. Telegram-бот для записи на услуги и напоминаний. Python, aiogram, SQLite.">
+    </picture></a>
+  <a href="https://github.com/kotysheff/travelwisebot"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/travelwisebot-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/travelwisebot-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/travelwisebot-dark.svg">
+      <img src="assets/last-train/cards/travelwisebot-light.svg" width="48%" alt="TravelWise. Telegram-бот для планирования поездок и получения прогноза погоды. Python, aiogram, SQLite.">
+    </picture></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:6366f1,100:3b82f6&height=110&section=footer" width="100%"/>
+<p align="center">
+  <a href="https://github.com/kotysheff/qt-3d-studio-orders"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/qt-3d-studio-orders-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/qt-3d-studio-orders-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/qt-3d-studio-orders-dark.svg">
+      <img src="assets/last-train/cards/qt-3d-studio-orders-light.svg" width="48%" alt="3D Studio Orders. Учебное приложение для учёта заказов 3D-студии. C++, Qt Widgets, CMake.">
+    </picture></a>
+  <a href="https://github.com/kotysheff/loglens-cli"><picture>
+      <source media="(max-width: 559px) and (prefers-color-scheme: dark)" srcset="assets/last-train/cards/loglens-cli-dark-mobile.svg">
+      <source media="(max-width: 559px)" srcset="assets/last-train/cards/loglens-cli-light-mobile.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/cards/loglens-cli-dark.svg">
+      <img src="assets/last-train/cards/loglens-cli-light.svg" width="48%" alt="LogLens. В разработке. Модели логов, валидация и тесты. Python, pytest.">
+    </picture></a>
+</p>
+
+## `$ activity`
+
+<a href="https://github.com/kotysheff">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://contribkit.app/user/kotysheff.svg?palette=tokyonight&amp;shape=square&amp;background=transparent">
+    <img src="https://ghchart.rshah.org/596985/kotysheff" width="663" alt="Календарь активности GitHub за последние 12 месяцев. Цвет клетки показывает интенсивность вкладов за день.">
+  </picture>
+</a>
+
+## `$ stats`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/stats/languages-dark.svg">
+    <img src="assets/last-train/stats/languages-light.svg" width="344" height="164" alt="Языки в публичных проектах по объёму кода, без HTML-отчётов">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/last-train/stats/overview-dark.svg">
+    <img src="assets/last-train/stats/overview-light.svg" width="344" height="164" alt="GitHub: число публичных проектов, звёзд и публичных коммитов за 12 месяцев">
+  </picture>
+</p>

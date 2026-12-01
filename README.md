@@ -41,45 +41,55 @@
 
 ## `$ toolkit`
 
-**Знаю на хорошем уровне**
+**CG и композитинг**
 
 <p align="center">
   <img src="assets/last-train/tech/houdini.svg" width="72" height="62" alt="Houdini" title="Houdini">
   <img src="assets/last-train/tech/nuke.svg" width="72" height="62" alt="Nuke" title="Nuke">
-  <img src="assets/last-train/tech/postman.svg" width="72" height="62" alt="Postman" title="Postman">
-  <img src="assets/last-train/tech/python.svg" width="72" height="62" alt="Python" title="Python">
-  <img src="assets/last-train/tech/sql.svg" width="72" height="62" alt="SQL" title="SQL">
-  <img src="assets/last-train/tech/git.svg" width="72" height="62" alt="Git" title="Git">
-  <img src="assets/last-train/tech/github.svg" width="72" height="62" alt="GitHub" title="GitHub">
 </p>
 
-**Знаю на базовом уровне**
+**Тестирование и автоматизация**
 
 <p align="center">
-  <img src="assets/last-train/tech/cplusplus.svg" width="72" height="62" alt="C++" title="C++">
-  <img src="assets/last-train/tech/qt.svg" width="72" height="62" alt="Qt" title="Qt">
-  <img src="assets/last-train/tech/mysql.svg" width="72" height="62" alt="MySQL" title="MySQL">
-  <img src="assets/last-train/tech/sqlite.svg" width="72" height="62" alt="SQLite" title="SQLite">
-  <img src="assets/last-train/tech/githubactions.svg" width="72" height="62" alt="GitHub Actions" title="GitHub Actions">
-  <img src="assets/last-train/tech/aiogram.svg" width="72" height="62" alt="aiogram" title="aiogram">
+  <img src="assets/last-train/tech/postman.svg" width="72" height="62" alt="Postman" title="Postman">
   <img src="assets/last-train/tech/newman.svg" width="72" height="62" alt="Newman" title="Newman">
-  <img src="assets/last-train/tech/cmake.svg" width="72" height="62" alt="CMake" title="CMake">
-  <img src="assets/last-train/tech/cloudflare.svg" width="72" height="62" alt="Cloudflare" title="Cloudflare">
-  <img src="assets/last-train/tech/numpy.svg" width="72" height="62" alt="NumPy" title="NumPy">
   <img src="assets/last-train/tech/pytest.svg" width="72" height="62" alt="pytest" title="pytest">
 </p>
 
-**Сейчас учу**
+**Разработка**
 
 <p align="center">
+  <img src="assets/last-train/tech/python.svg" width="72" height="62" alt="Python" title="Python">
   <img src="assets/last-train/tech/java.svg" width="72" height="62" alt="Java" title="Java">
+  <img src="assets/last-train/tech/cplusplus.svg" width="72" height="62" alt="C++" title="C++">
+  <img src="assets/last-train/tech/qt.svg" width="72" height="62" alt="Qt" title="Qt">
+  <img src="assets/last-train/tech/cmake.svg" width="72" height="62" alt="CMake" title="CMake">
+  <img src="assets/last-train/tech/aiogram.svg" width="72" height="62" alt="aiogram" title="aiogram">
+  <img src="assets/last-train/tech/numpy.svg" width="72" height="62" alt="NumPy" title="NumPy">
+</p>
+
+**Базы данных и потоки событий**
+
+<p align="center">
+  <img src="assets/last-train/tech/sql.svg" width="72" height="62" alt="SQL" title="SQL">
   <img src="assets/last-train/tech/postgresql.svg" width="72" height="62" alt="PostgreSQL" title="PostgreSQL">
-  <img src="assets/last-train/tech/linux.svg" width="72" height="62" alt="Linux" title="Linux">
+  <img src="assets/last-train/tech/mysql.svg" width="72" height="62" alt="MySQL" title="MySQL">
+  <img src="assets/last-train/tech/sqlite.svg" width="72" height="62" alt="SQLite" title="SQLite">
+  <img src="assets/last-train/tech/redis.svg" width="72" height="62" alt="Redis" title="Redis">
   <img src="assets/last-train/tech/dbeaver.svg" width="72" height="62" alt="DBeaver" title="DBeaver">
+  <img src="assets/last-train/tech/kafka.svg" width="72" height="62" alt="Apache Kafka" title="Apache Kafka">
+</p>
+
+**Контроль версий и инфраструктура**
+
+<p align="center">
+  <img src="assets/last-train/tech/git.svg" width="72" height="62" alt="Git" title="Git">
+  <img src="assets/last-train/tech/github.svg" width="72" height="62" alt="GitHub" title="GitHub">
+  <img src="assets/last-train/tech/githubactions.svg" width="72" height="62" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/last-train/tech/linux.svg" width="72" height="62" alt="Linux" title="Linux">
   <img src="assets/last-train/tech/docker.svg" width="72" height="62" alt="Docker" title="Docker">
   <img src="assets/last-train/tech/kubernetes.svg" width="72" height="62" alt="Kubernetes" title="Kubernetes">
-  <img src="assets/last-train/tech/redis.svg" width="72" height="62" alt="Redis" title="Redis">
-  <img src="assets/last-train/tech/kafka.svg" width="72" height="62" alt="Apache Kafka" title="Apache Kafka">
+  <img src="assets/last-train/tech/cloudflare.svg" width="72" height="62" alt="Cloudflare" title="Cloudflare">
 </p>
 
 ## `$ projects` <img src="assets/last-train/signal.svg" width="53" height="15" alt="">
@@ -137,15 +147,6 @@
       <img src="assets/last-train/cards/loglens-cli-light.svg" width="48%" alt="LogLens. В разработке. Модели логов, валидация и тесты. Python, pytest.">
     </picture></a>
 </p>
-
-## `$ activity`
-
-<a href="https://github.com/kotysheff">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://contribkit.app/user/kotysheff.svg?palette=tokyonight&amp;shape=square&amp;background=transparent">
-    <img src="https://ghchart.rshah.org/596985/kotysheff" width="663" alt="Календарь активности GitHub за последние 12 месяцев. Цвет клетки показывает интенсивность вкладов за день.">
-  </picture>
-</a>
 
 ## `$ stats`
 

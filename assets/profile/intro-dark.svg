@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="101" viewBox="0 0 550 101">
+<defs><clipPath id="line"><rect class="reveal" width="330" height="23" y="74"/></clipPath></defs>
+<style>
+.reveal, .caret { transform-box: view-box }
+.reveal { animation: type 6.5s steps(30,end) infinite }
+.caret { animation: type 6.5s steps(30,end) infinite, blink 1.5s steps(1,end) infinite }
+@keyframes type { 0%,6% { transform: translateX(-330px) } 40%,100% { transform: translateX(0) } }
+@keyframes blink { 58% { opacity: .25 } }
+@media (prefers-reduced-motion: reduce) { .reveal, .caret { animation: none } }
+</style>
+<text x="0" y="58" fill="#e7e7e7" font-family="Georgia, 'Times New Roman', serif" font-size="57" font-weight="700" letter-spacing="-2.5">Привет, я kotysheff</text>
+<text x="0" y="91" fill="#a9a9a9" font-family="monospace" font-size="17" clip-path="url(#line)">$ тесты / Java / 3D и композитинг</text>
+<rect class="caret" x="329" y="78" width="7" height="15" rx="1" fill="#a9a9a9"/>
+</svg>

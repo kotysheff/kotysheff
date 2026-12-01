@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="93" height="14" viewBox="0 0 93 14">
+  <style>
+    .cursor { animation: relay 4.8s steps(6,end) infinite }
+    @keyframes relay { 0%,8% { transform: translateX(0) } 60%,100% { transform: translateX(60px) } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+  </style>
+  <path d="M1 7h8m10 0h8m2 0h8m2 0h8m2 0h8m2 0h8m2 0h8m9 0h5" fill="none" stroke="#828282" stroke-opacity=".62"/>
+  <rect x="17" y="5" width="6" height="4" rx="1" class="cursor" fill="#828282"/>
+</svg>

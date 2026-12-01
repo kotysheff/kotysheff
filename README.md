@@ -1,95 +1,118 @@
-<div align="center">
+<sub><code>kotysheff / README.md</code></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:6366f1,100:8b5cf6&height=200&section=header&text=kotysheff&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=QA%20·%20Telegram-боты%20·%20Java%20·%203D/CG&descAlignY=58&descSize=18" width="100%"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/rain.png">
+  <img src="assets/profile/rain.gif" width="780" height="202" alt="Монохромный кадр манги: дождь над крышами, провода и юноша в профиль">
+</picture>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=560&lines=Тестирую+то%2C+что+другие+написали;Пишу+Telegram-ботов+для+бизнеса;Учу+Java+и+Spring;Разрабатываю+ScryX" alt="Typing SVG" /></a>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/intro-dark.svg">
+    <img src="assets/profile/intro-light.svg" width="550" height="101" alt="Привет, я kotysheff. Тесты, Java, 3D и композитинг">
+  </picture>
+</h1>
 
-<a href="https://t.me/kotysheff"><img src="https://img.shields.io/badge/Telegram-@kotysheff-6366f1?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+## `$ whoami`
 
-</div>
+<picture>
+  <source media="(max-width: 719px)" srcset="assets/profile/empty.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/desk.png">
+  <img align="right" src="assets/profile/desk.gif" alt="">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
+Я работаю в QA. Люблю момент, когда из «иногда ломается» получается короткая и понятная последовательность шагов. Сейчас учу **Java** для автоматизации: хочу увереннее писать тесты и лучше понимать код, который проверяю.
 
-## 💠 Обо мне
+В свободное время переключаюсь на 3D. Собираю сцены в Houdini, а кадры довожу в Nuke. Мне нравится нодовый подход: можно вернуться к любому шагу и посмотреть, как он повлиял на кадр.
 
-- 🧪 Занимаюсь тестированием: ручным и API, двигаюсь в автоматизацию
-- ☕ Учу **Java** и **Spring Boot**
-- 🔭 Разрабатываю **ScryX**, приложение для ревью и проверки рендеров и медиа
-- 🤖 Делаю Telegram-ботов для малого бизнеса
-- 🎬 Работаю с 3D и композитингом в Houdini и Nuke
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
-
-## 🧪 QA
-
-| Проект | Что внутри |
-|---|---|
-| [**restful-booker-api-tests**](https://github.com/kotysheff/restful-booker-api-tests) | API-тесты в Postman/Newman, CI на GitHub Actions, отчёты на GitHub Pages |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
-
-## 🤖 Telegram-боты для бизнеса
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [📨 lead-bot](https://github.com/kotysheff/lead-bot)
-Приём заявок от клиентов: пошаговый сценарий, уведомления владельцу, автоматическая запись в Google Таблицу.
-
-![Python](https://img.shields.io/badge/Python-3b82f6?style=flat-square&logo=python&logoColor=white)
-![aiogram](https://img.shields.io/badge/aiogram_3-6366f1?style=flat-square&logo=telegram&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-8b5cf6?style=flat-square&logo=googlesheets&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [✂️ booking-bot](https://github.com/kotysheff/booking-bot)
-Онлайн-запись на услуги: мастера, свободные слоты, защита от двойной записи, напоминания клиентам.
-
-![Python](https://img.shields.io/badge/Python-3b82f6?style=flat-square&logo=python&logoColor=white)
-![aiogram](https://img.shields.io/badge/aiogram_3-6366f1?style=flat-square&logo=telegram&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-8b5cf6?style=flat-square&logo=databricks&logoColor=white)
-
-</td>
-</tr>
-</table>
+Из этих двух интересов вырос **ScryX**. Это прототип просмотрщика рендеров, в котором я пробую автоматизировать часть технических проверок.
 
 <div align="center">
-
-**Нужен бот для бизнеса?** 👉 [Напишите мне в Telegram](https://t.me/kotysheff)
-
+  <picture>
+    <source media="(min-width: 720px)" srcset="assets/profile/empty.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/desk.png">
+    <img src="assets/profile/desk.gif" alt="">
+  </picture>
+  <br clear="right">
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
+## `$ toolkit`
 
-## 🛠 Другие проекты
+**Использую**
 
-- 🔭 **ScryX** (в разработке): ревью и QC рендеров и медиа
-- [**DocValidator**](https://github.com/kotysheff/DocValidator): CLI-проверка структуры документов по JSON-требованиям
-- [**LogLens**](https://github.com/kotysheff/LogLens): CLI-анализ логов
+<p>
+  <img src="assets/profile/tool-python.svg" width="43" height="43" alt="Python" title="Python">
+  <img src="assets/profile/tool-git.svg" width="43" height="43" alt="Git" title="Git">
+  <img src="assets/profile/tool-github.svg" width="43" height="43" alt="GitHub" title="GitHub">
+  <img src="assets/profile/tool-postman.svg" width="43" height="43" alt="Postman" title="Postman">
+  <img src="assets/profile/tool-houdini.svg" width="43" height="43" alt="Houdini" title="Houdini">
+  <img src="assets/profile/tool-nuke.svg" width="43" height="43" alt="Nuke" title="Nuke">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
+**Изучаю и практикую**
 
-## ⚙️ Стек
+<p>
+  <img src="assets/profile/tool-java.svg" width="43" height="43" alt="Java" title="Java">
+  <img src="assets/profile/tool-sql.svg" width="43" height="43" alt="SQL" title="SQL">
+  <img src="assets/profile/tool-postgresql.svg" width="43" height="43" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/profile/tool-linux.png" width="43" height="43" alt="Linux" title="Linux">
+</p>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,py,cpp,mysql,git,github,linux,bash,postman,md&perline=11" />
+Сейчас в фокусе **Java**. Дальше — Spring Boot.
+
+## `$ projects` <img src="assets/profile/channel.svg" width="93" height="14" alt="">
+
+### [`./ScryX`](https://github.com/kotysheff/ScryX)
+
+> **CG/VFX · прототип**<br>
+> Просмотр последовательностей рендеров и эксперименты с автоматическими проверками кадров.
+
+### [`./restful-booker-api-tests`](https://github.com/kotysheff/restful-booker-api-tests)
+
+> **QA · Postman / Newman**<br>
+> Практика тестирования REST API с коллекцией запросов и отчётом по найденным дефектам.
+
+### [`./DocValidator`](https://github.com/kotysheff/doc_validator)
+
+> **Python · CLI и GUI**<br>
+> Проверяет, всё ли на месте в папке с документами, по правилам из JSON.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/monitor.png">
+  <img src="assets/profile/monitor.gif" width="117" alt="Маленький манга-кадр: на старом мониторе медленно движется строка развёртки">
+</picture>
+
+## `$ activity`
+
+**197 вкладов за 12 месяцев** · 36 активных дней · [снимок на 1 декабря 2026](https://github.com/kotysheff)
+
+<p>
+  <a href="https://github.com/kotysheff?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkotysheff&amp;query=%24.public_repos&amp;label=%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B5%D0%BF%D0%BE&amp;labelColor=252525&amp;color=555555&amp;style=flat-square&amp;logo=github&amp;logoColor=efefef" height="23" alt="Число публичных репозиториев GitHub"></a>
+  <a href="https://github.com/kotysheff?tab=followers"><img src="https://img.shields.io/github/followers/kotysheff?label=%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%87%D0%B8%D0%BA%D0%B8&amp;labelColor=252525&amp;color=555555&amp;style=flat-square" height="23" alt="Число подписчиков GitHub"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kotysheff&amp;bg_color=101010&amp;color=cacaca&amp;line=cacaca&amp;point=eeeeee&amp;area=true&amp;area_color=555555&amp;hide_border=true&amp;hide_title=true&amp;days=28">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kotysheff&amp;bg_color=f6f6f6&amp;color=333333&amp;line=4c4c4c&amp;point=111111&amp;area=true&amp;area_color=bbbbbb&amp;hide_border=true&amp;hide_title=true&amp;days=28" width="620" alt="График активности kotysheff на GitHub за последние 28 дней">
+</picture>
+
+## `$ connect`
+
+<p>
+  <a href="https://t.me/kotysheff"><img src="assets/profile/connect-telegram-personal.svg" width="49" height="49" alt=""> Личный Telegram</a>
+  ·
+  <a href="https://t.me/kotysheff_blog"><img src="assets/profile/connect-telegram-channel.svg" width="49" height="49" alt=""> Канал</a>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Houdini-6366f1?style=for-the-badge&logo=houdini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nuke-7c3aed?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/DaVinci_Resolve-3b82f6?style=for-the-badge&logo=davinciresolve&logoColor=white"/>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/night.png">
+    <img src="assets/profile/night.gif" width="160" alt="Ночное окно в каплях дождя, в доме напротив горит свет">
+  </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:8b5cf6&height=3" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/end-dark.svg">
+  <img src="assets/profile/end-light.svg" width="780" height="10" alt="">
+</picture>
 
-## 📊 Статистика
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kotysheff&show_icons=true&locale=ru&bg_color=0d1117&title_color=8b5cf6&icon_color=60a5fa&text_color=c7d2fe&border_color=6366f1&border_radius=14" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kotysheff&layout=compact&locale=ru&bg_color=0d1117&title_color=8b5cf6&text_color=c7d2fe&border_color=6366f1&border_radius=14" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:6366f1,100:3b82f6&height=110&section=footer" width="100%"/>
+<sub><code>Конец передачи</code></sub>

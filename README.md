@@ -90,8 +90,6 @@
 <p align="center">
   <img src="assets/last-train/tech/houdini.svg" width="72" height="62" alt="Houdini" title="Houdini">
   <img src="assets/last-train/tech/nuke.svg" width="72" height="62" alt="Nuke" title="Nuke">
-  <img src="assets/last-train/tech/blender.svg" width="72" height="62" alt="Blender" title="Blender">
-  <img src="assets/last-train/tech/davinciresolve.svg" width="72" height="62" alt="DaVinci Resolve" title="DaVinci Resolve">
 </p>
 
 ## `$ projects` <img src="assets/last-train/signal.svg" width="53" height="15" alt="">

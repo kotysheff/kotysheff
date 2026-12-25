@@ -1,9 +1,13 @@
 import re
 from pathlib import Path
+import sys
 import unittest
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import profile_projects
+
 SVG = "{http://www.w3.org/2000/svg}"
 CARD = re.compile(r"^(?P<project>.+)-(?P<theme>light|dark)(?P<mobile>-mobile)?\.svg$")
 
@@ -39,6 +43,13 @@ class ProfileContentTests(unittest.TestCase):
             )
             for mobile in (False, True):
                 self.assertEqual(texts(files[("light", mobile)]), texts(files[("dark", mobile)]), project)
+
+    def test_project_cards_match_source_data(self):
+        expected = profile_projects.render_cards()
+        actual = {path.name for path in (ROOT / "assets" / "last-train" / "cards").glob("*.svg")}
+        self.assertEqual(actual, set(expected))
+        for name, content in expected.items():
+            self.assertEqual((ROOT / "assets" / "last-train" / "cards" / name).read_text(encoding="utf-8"), content, name)
 
 
 if __name__ == "__main__":

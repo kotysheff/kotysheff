@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kotysheff — Кинопостер</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --paper: #f1ece2;
+      --ink: #181512;
+      --muted: #665e52;
+      --line: #c9bda9;
+      --accent: #9d3d27;
+      --frame: #0c0d0f;
+    }
+    [data-theme="dark"] {
+      --paper: #0b0c0e;
+      --ink: #f0e8da;
+      --muted: #a69b8b;
+      --line: #332f29;
+      --accent: #d8ad78;
+      --frame: #050607;
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    [data-theme="light"] { color-scheme: light; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .readme { max-width: 940px; margin: 0 auto; padding: 34px 28px 64px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .topline {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .poster-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) 300px;
+      gap: 28px;
+      align-items: end;
+      padding: 44px 0 38px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .issue {
+      margin: 0 0 20px;
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(74px, 16vw, 132px);
+      font-weight: 700;
+      line-height: .78;
+      letter-spacing: -.065em;
+    }
+    .tagline {
+      max-width: 360px;
+      margin: 24px 0 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+    .tagline b { color: var(--ink); font-weight: 700; }
+    .poster-frame {
+      margin: 0;
+      position: relative;
+      transform: rotate(-1.1deg);
+    }
+    .poster-frame img { display: block; width: 100%; height: auto; border: 6px solid var(--frame); box-shadow: 10px 12px 0 var(--accent); }
+    .poster-frame figcaption {
+      margin-top: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .lead {
+      margin: 34px 0 0;
+      max-width: 700px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25px;
+      line-height: 1.35;
+      letter-spacing: -.015em;
+    }
+    .lead em { color: var(--accent); font-style: normal; }
+    .small { max-width: 660px; margin: 14px 0 0; color: var(--muted); font-size: 13.5px; }
+    .section { margin-top: 48px; }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 0;
+    }
+    .section-head .num { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: .1em; }
+    .section-head h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 29px; letter-spacing: -.03em; }
+    .section-head em { margin-left: auto; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+    .film-list { margin: 0; padding: 0; list-style: none; }
+    .film-row { display: grid; grid-template-columns: 46px minmax(0, 1fr) 160px 20px; gap: 16px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .film-row .film-num { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; }
+    .film-row h3 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 27px; font-weight: 700; line-height: 1.05; letter-spacing: -.03em; }
+    .film-row p { margin: 4px 0 0; color: var(--muted); font-size: 12.5px; }
+    .film-row .kind { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; text-align: right; line-height: 1.6; }
+    .film-row .go { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; text-align: right; }
+    .credits { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+    .credit .label { display: block; margin-bottom: 9px; color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
+    .credit p { margin: 0; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; line-height: 1.9; }
+    .numbers { display: flex; flex-wrap: wrap; gap: 14px 34px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .numbers b { font-family: Georgia, "Times New Roman", serif; font-size: 36px; line-height: 1; letter-spacing: -.04em; }
+    .numbers span { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: .04em; }
+    .numbers .langs { margin-left: auto; }
+    .outro { margin-top: 48px; padding-top: 26px; border-top: 2px solid var(--ink); display: flex; justify-content: space-between; gap: 20px; align-items: flex-end; }
+    .outro p { margin: 0; max-width: 420px; font-family: Georgia, "Times New Roman", serif; font-size: 25px; line-height: 1.15; letter-spacing: -.03em; }
+    .outro a { display: inline-block; color: var(--ink); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+    .outro a:hover { color: var(--accent); }
+    .footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 36px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+    @media (max-width: 760px) {
+      .readme { padding: 24px 18px 52px; }
+      .poster-hero { grid-template-columns: 1fr; gap: 24px; padding-top: 30px; }
+      .poster-frame { max-width: 290px; transform: rotate(-1.1deg) translateX(6px); }
+      .film-row { grid-template-columns: 28px minmax(0, 1fr) 20px; gap: 10px; }
+      .film-row .kind { display: none; }
+      .credits { grid-template-columns: 1fr 1fr; }
+      .numbers .langs { margin-left: 0; }
+      .outro { flex-direction: column; align-items: flex-start; }
+      .footer { flex-direction: column; gap: 8px; }
+    }
+    @media (max-width: 480px) {
+      .credits { grid-template-columns: 1fr; }
+      .lead { font-size: 21px; }
+    }
+  </style>
+  <script src="theme.js"></script>
+</head>
+<body>
+  <main class="readme">
+    <div class="topline">
+      <span>kotysheff / README</span>
+      <span>портфолио · 2026</span>
+    </div>
+
+    <header class="poster-hero">
+      <div>
+        <p class="issue">QA-автоматизация / CG-VFX</p>
+        <h1>koty<br>sheff</h1>
+        <p class="tagline"><b>Проверяю, что работает.</b><br>Смотрю, как это выглядит.</p>
+      </div>
+      <figure class="poster-frame">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="../assets/last-train/shelter.png">
+          <img src="../assets/last-train/shelter.gif" alt="Ночная японская станция, герой ждёт поезд">
+        </picture>
+        <figcaption>кадр из профиля / 2026</figcaption>
+      </figure>
+    </header>
+
+    <p class="lead">Привет! Меня зовут <em>kotysheff</em>. Изучаю программирование, в основном Java и Python. В свободное время занимаюсь компьютерной графикой: Houdini, Nuke, монтаж.</p>
+    <p class="small">Потихоньку осваиваю новые технологии и пытаюсь воплощать идеи в небольших проектах. Сейчас один из основных — ScryX, инструмент для проверки рендеров.</p>
+
+    <section class="section">
+      <div class="section-head"><span class="num">01</span><h2>Работы</h2><em>фильмография</em></div>
+      <ul class="film-list">
+        <li><a class="film-row" href="https://github.com/kotysheff/ScryX"><span class="film-num">01</span><span><h3>ScryX</h3><p>проверка и просмотр CG/VFX-кадров</p></span><span class="kind">Python<br>CG / VFX</span><span class="go">↗</span></a></li>
+        <li><a class="film-row" href="https://github.com/kotysheff/restful-booker-api-tests"><span class="film-num">02</span><span><h3>Restful Booker</h3><p>тест-дизайн REST API и отчёт по дефектам</p></span><span class="kind">QA<br>Postman / Newman</span><span class="go">↗</span></a></li>
+        <li><a class="film-row" href="https://github.com/kotysheff/doc_validator"><span class="film-num">03</span><span><h3>DocValidator</h3><p>проверка папки по заданным правилам</p></span><span class="kind">Python<br>pytest</span><span class="go">↗</span></a></li>
+        <li><a class="film-row" href="https://github.com/kotysheff/loglens-cli"><span class="film-num">04</span><span><h3>LogLens</h3><p>модели логов, валидация и тесты</p></span><span class="kind">Python<br>в разработке</span><span class="go">↗</span></a></li>
+        <li><a class="film-row" href="https://github.com/kotysheff/booking-bot"><span class="film-num">05</span><span><h3>Booking Bot</h3><p>запись на услуги и напоминания</p></span><span class="kind">Telegram<br>aiogram</span><span class="go">↗</span></a></li>
+        <li><a class="film-row" href="https://github.com/kotysheff/travelwisebot"><span class="film-num">06</span><span><h3>TravelWise</h3><p>поездки и прогноз погоды</p></span><span class="kind">Telegram<br>aiogram</span><span class="go">↗</span></a></li>
+        <li><a class="film-row" href="https://github.com/kotysheff/qt-3d-studio-orders"><span class="film-num">07</span><span><h3>3D Studio Orders</h3><p>учёт заказов 3D-студии</p></span><span class="kind">C++ / Qt<br>учебный</span><span class="go">↗</span></a></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="num">02</span><h2>Титры</h2><em>инструменты</em></div>
+      <div class="credits" style="margin-top: 22px;">
+        <div class="credit"><span class="label">Проверка</span><p>pytest<br>Postman<br>Newman<br>GitHub Actions</p></div>
+        <div class="credit"><span class="label">Код</span><p>Python<br>Java<br>C++ / Qt<br>aiogram</p></div>
+        <div class="credit"><span class="label">Данные</span><p>SQL<br>PostgreSQL<br>MySQL<br>SQLite</p></div>
+        <div class="credit"><span class="label">Кадр</span><p>Houdini<br>Nuke<br>NumPy<br>Git / Linux</p></div>
+      </div>
+    </section>
+
+    <section style="margin-top: 42px;">
+      <div class="numbers">
+        <span><b>7</b> проектов</span>
+        <span><b>5</b> звёзд</span>
+        <span><b>106</b> коммитов / 12 мес.</span>
+        <span class="langs">Python 80,5% · C++ 17,7% · QML 1,2%</span>
+      </div>
+    </section>
+
+    <div class="outro">
+      <p>Если нужно проверить, автоматизировать или собрать — пиши.</p>
+      <a href="https://t.me/kotysheff">Telegram → @kotysheff</a>
+    </div>
+
+    <div class="footer">
+      <span>kotysheff / портфолио</span>
+      <span><a href="https://github.com/kotysheff">github.com/kotysheff</a></span>
+    </div>
+  </main>
+</body>
+</html>

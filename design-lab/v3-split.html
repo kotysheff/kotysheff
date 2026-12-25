@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kotysheff — Два режима</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --fg: #171c24;
+      --muted: #5d6877;
+      --line: #cfd6df;
+      --soft: #eef2f7;
+      --blue: #1d5fa8;
+      --blue-soft: #e4eefb;
+      --amber: #a56a22;
+      --amber-soft: #f7ecdd;
+    }
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8b949e;
+      --line: #30363d;
+      --soft: #161b22;
+      --blue: #79c0ff;
+      --blue-soft: rgba(88, 166, 255, .1);
+      --amber: #d8ad78;
+      --amber-soft: rgba(216, 173, 120, .1);
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    [data-theme="light"] { color-scheme: light; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .readme { max-width: 900px; margin: 0 auto; padding: 40px 28px 76px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .topline {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .masthead { padding: 32px 0 26px; }
+    .kicker {
+      margin: 0 0 14px;
+      color: var(--amber);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(58px, 12vw, 104px);
+      font-weight: 760;
+      letter-spacing: -.07em;
+      line-height: .88;
+    }
+    .statement { max-width: 650px; margin: 20px 0 0; color: var(--muted); font-size: 17px; line-height: 1.6; }
+    .statement b { color: var(--fg); font-weight: 600; }
+    .duo {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      overflow: hidden;
+      min-height: 390px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--soft);
+    }
+    .panel { padding: 26px; }
+    .systems { display: flex; flex-direction: column; background: var(--blue-soft); }
+    .panel-label {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .systems .panel-label span:first-child { color: var(--blue); }
+    .systems h2 { margin: 24px 0 10px; font-size: 29px; line-height: 1.1; letter-spacing: -.03em; }
+    .systems p { margin: 0; color: var(--muted); font-size: 13.5px; }
+    .pipeline {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin: 26px 0 24px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+    }
+    .node { padding: 6px 8px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--fg); }
+    .arrow { color: var(--blue); }
+    .systems ul { margin: 0; padding: 0; list-style: none; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; line-height: 1.9; }
+    .systems ul b { color: var(--fg); font-weight: 500; }
+    .frames { position: relative; min-height: 320px; padding: 0; overflow: hidden; background: #0b0f14; color: #f4efe6; }
+    .frames img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .88; }
+    .frames::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 7, 11, .08), rgba(4, 7, 11, .82)); }
+    .frames-copy { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 24px; }
+    .frames .panel-label { color: rgba(244, 239, 230, .72); }
+    .frames .panel-label span:first-child { color: #d8ad78; }
+    .frames blockquote {
+      margin: 0;
+      max-width: 220px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      font-style: italic;
+      line-height: 1.08;
+      letter-spacing: -.02em;
+    }
+    .frames small { display: block; margin-top: 10px; color: rgba(244, 239, 230, .7); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; }
+    .about { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; margin-top: 36px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .about .label { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; }
+    .about p { margin: 0; font-size: 15px; line-height: 1.7; }
+    .about p + p { margin-top: 10px; color: var(--muted); font-size: 13.5px; }
+    .section { margin-top: 46px; }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 13px;
+      margin-bottom: 16px;
+    }
+    .section-head span:first-child { color: var(--blue); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; }
+    .section-head h2 { margin: 0; font-size: 21px; font-weight: 650; letter-spacing: -.02em; }
+    .section-head em { margin-left: auto; color: var(--muted); font-family: Georgia, "Times New Roman", serif; font-size: 15px; }
+    .work-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 30px; border-top: 1px solid var(--line); }
+    .work-row { display: grid; grid-template-columns: 25px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; padding: 15px 0; border-bottom: 1px solid var(--line); transition: color .15s ease; }
+    .work-row:hover { color: var(--blue); }
+    .work-row .num { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; }
+    .work-row .name { font-size: 16px; font-weight: 600; letter-spacing: -.01em; }
+    .work-row .name small { display: block; color: var(--muted); font-size: 11px; font-weight: 400; letter-spacing: 0; }
+    .work-row .kind { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9px; text-align: right; }
+    .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .tool-group .label { display: block; margin-bottom: 8px; color: var(--blue); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: .07em; text-transform: uppercase; }
+    .tool-group p { margin: 0; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; line-height: 1.85; }
+    .stat-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px 32px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .stat-row b { font-family: Georgia, "Times New Roman", serif; font-size: 31px; font-weight: 700; letter-spacing: -.03em; }
+    .stat-row span { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; }
+    .stat-row .langs { margin-left: auto; }
+    .footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 42px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; }
+    .footer a { color: var(--blue); }
+    @media (max-width: 720px) {
+      .readme { padding: 26px 18px 58px; }
+      .duo { grid-template-columns: 1fr; }
+      .frames { min-height: 300px; }
+      .about { grid-template-columns: 1fr; gap: 10px; }
+      .work-list { grid-template-columns: 1fr; }
+      .tools { grid-template-columns: 1fr 1fr; }
+      .footer { flex-direction: column; gap: 8px; }
+    }
+    @media (max-width: 480px) {
+      .tools { grid-template-columns: 1fr; }
+      .statement { font-size: 15px; }
+    }
+  </style>
+  <script src="theme.js"></script>
+</head>
+<body>
+  <main class="readme">
+    <div class="topline">
+      <span>kotysheff / README</span>
+      <span>QA-автоматизация · CG/VFX</span>
+    </div>
+
+    <header class="masthead">
+      <p class="kicker">Портфолио / 2026</p>
+      <h1>kotysheff</h1>
+      <p class="statement"><b>Проверяю системы. Смотрю на кадры.</b> QA-практика, автоматизация на Python и компьютерная графика — две части одной работы.</p>
+    </header>
+
+    <section class="duo">
+      <div class="panel systems">
+        <div class="panel-label"><span>01 / Системы</span><span>test · automate</span></div>
+        <h2>Проверяю,<br>что работает.</h2>
+        <p>REST API, тест-дизайн, автотесты и небольшие инструменты, которые избавляют от ручной проверки.</p>
+        <div class="pipeline">
+          <span class="node">request</span><span class="arrow">→</span><span class="node">check</span><span class="arrow">→</span><span class="node">report</span>
+        </div>
+        <ul>
+          <li><b>Python</b> · pytest · Postman · Newman</li>
+          <li><b>Java</b> · C++ / Qt · SQL</li>
+          <li><b>Git</b> · GitHub Actions · Linux</li>
+        </ul>
+      </div>
+      <div class="panel frames">
+        <img src="../assets/last-train/shelter.png" alt="Ночная японская станция: герой ждёт поезд">
+        <div class="frames-copy">
+          <div class="panel-label"><span>02 / Кадры</span><span>observe · build</span></div>
+          <div>
+            <blockquote>Сначала увидеть. Потом собрать.</blockquote>
+            <small>ScryX · Houdini · Nuke</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="label">Whoami</div>
+      <div>
+        <p>Привет! Меня зовут kotysheff. Изучаю программирование, в основном Java и Python. В свободное время занимаюсь компьютерной графикой: Houdini, Nuke, монтаж.</p>
+        <p>Сейчас один из основных проектов — ScryX, инструмент для проверки рендеров. Параллельно практикую тестирование REST API и собираю небольших Telegram-ботов.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span>02</span><h2>Работы</h2><em>selected</em></div>
+      <div class="work-list">
+        <a class="work-row" href="https://github.com/kotysheff/ScryX"><span class="num">01</span><span class="name">ScryX<small>проверка и просмотр CG/VFX-кадров</small></span><span class="kind">Python / CG</span></a>
+        <a class="work-row" href="https://github.com/kotysheff/restful-booker-api-tests"><span class="num">02</span><span class="name">Restful Booker<small>тест-дизайн и отчёт по дефектам</small></span><span class="kind">QA</span></a>
+        <a class="work-row" href="https://github.com/kotysheff/doc_validator"><span class="num">03</span><span class="name">DocValidator<small>проверка папки по правилам</small></span><span class="kind">Python</span></a>
+        <a class="work-row" href="https://github.com/kotysheff/loglens-cli"><span class="num">04</span><span class="name">LogLens<small>модели логов, валидация и тесты</small></span><span class="kind">WIP</span></a>
+        <a class="work-row" href="https://github.com/kotysheff/booking-bot"><span class="num">05</span><span class="name">Booking Bot<small>запись на услуги и напоминания</small></span><span class="kind">aiogram</span></a>
+        <a class="work-row" href="https://github.com/kotysheff/travelwisebot"><span class="num">06</span><span class="name">TravelWise<small>поездки и прогноз погоды</small></span><span class="kind">aiogram</span></a>
+        <a class="work-row" href="https://github.com/kotysheff/qt-3d-studio-orders"><span class="num">07</span><span class="name">3D Studio Orders<small>учёт заказов 3D-студии</small></span><span class="kind">C++ / Qt</span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span>03</span><h2>Инструменты</h2><em>чем работаю</em></div>
+      <div class="tools">
+        <div class="tool-group"><span class="label">Проверка</span><p>pytest<br>Postman<br>Newman<br>GitHub Actions</p></div>
+        <div class="tool-group"><span class="label">Код</span><p>Python<br>Java<br>C++ / Qt<br>aiogram</p></div>
+        <div class="tool-group"><span class="label">Данные и кадр</span><p>SQL / PostgreSQL / SQLite<br>Houdini / Nuke<br>Git / Linux / Docker<br>NumPy</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="stat-row">
+        <span><b>7</b> публичных проектов</span>
+        <span><b>5</b> звёзд</span>
+        <span><b>106</b> коммитов за 12 месяцев</span>
+        <span class="langs">Python 80,5% · C++ 17,7% · QML 1,2%</span>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>kotysheff / Портфолио</span>
+      <span><a href="https://t.me/kotysheff">Telegram</a> · <a href="https://github.com/kotysheff">GitHub</a></span>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kotysheff — Последний поезд 2.0</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #59636e;
+      --line: #d8dee4;
+      --subtle: #f6f8fa;
+      --card: #f8f9fc;
+      --card-border: #b7c1d1;
+      --accent: #9a6326;
+      --accent-soft: #f3e7d8;
+      --shadow: 0 14px 30px rgba(31, 35, 40, .06);
+    }
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8b949e;
+      --line: #30363d;
+      --subtle: #161b22;
+      --card: #171e2a;
+      --card-border: #4a5669;
+      --accent: #d8ad78;
+      --accent-soft: rgba(216, 173, 120, .1);
+      --shadow: 0 18px 40px rgba(0, 0, 0, .28);
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    [data-theme="light"] { color-scheme: light; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .readme { max-width: 860px; margin: 0 auto; padding: 44px 28px 76px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .hero {
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+    .hero-banner {
+      display: block;
+      width: 100%;
+      aspect-ratio: 780 / 188;
+      object-fit: cover;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .hero-copy { padding: 24px 26px 26px; }
+    .hero-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(44px, 8vw, 64px);
+      line-height: .95;
+      letter-spacing: -.045em;
+    }
+    .role {
+      margin: 9px 0 0;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: .03em;
+    }
+    .role span { color: var(--accent); padding: 0 4px; }
+    .telegram { display: block; flex: 0 0 auto; line-height: 0; }
+    .telegram img { display: block; width: 127px; height: 40px; }
+    .lead { margin: 30px 2px 0; font-size: 17px; line-height: 1.65; }
+    .lead strong { font-weight: 650; }
+    .small { margin: 12px 2px 0; color: var(--muted); font-size: 13.5px; }
+    .section { margin-top: 50px; }
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head .num {
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: .08em;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .section-head .note {
+      margin-left: auto;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .now-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .now-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 190px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--subtle);
+    }
+    .now-card .kicker {
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .now-card h3 {
+      margin: 10px 0 6px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 29px;
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+    }
+    .now-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .now-card .link {
+      margin-top: auto;
+      padding-top: 16px;
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      text-decoration: none;
+    }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .card { display: block; border-radius: 12px; line-height: 0; transition: transform .18s ease; }
+    .card:hover { transform: translateY(-2px); }
+    .card.wide { grid-column: 1 / -1; }
+    .card img { display: block; width: 100%; height: auto; border-radius: 12px; }
+    .project-list { display: none; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .project-list li { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .project-list .idx { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; }
+    .project-list .name { font-weight: 650; }
+    .project-list .meta { margin-left: auto; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; text-align: right; }
+    .stack { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+    .stack-group .label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .stack-group p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .stat-strip {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      flex-wrap: wrap;
+      padding: 18px 0 16px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .stat { display: flex; align-items: baseline; gap: 9px; }
+    .stat b { font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+    .stat span { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: .04em; }
+    .langs { margin-left: auto; display: flex; gap: 12px; flex-wrap: wrap; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; }
+    .langs .py { color: var(--fg); }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 44px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+    }
+    .footer a { color: var(--accent); text-decoration: none; }
+    @media (max-width: 720px) {
+      .readme { padding: 28px 18px 60px; }
+      .hero-copy { padding: 20px 18px 22px; }
+      .hero-top { align-items: flex-start; flex-direction: column; gap: 14px; }
+      .telegram { align-self: flex-start; }
+      .now-grid { grid-template-columns: 1fr; }
+      .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .cards { display: none; }
+      .project-list { display: block; }
+      .lead { font-size: 15.5px; }
+      .section { margin-top: 38px; }
+      .stat-strip { gap: 16px 24px; }
+      .langs { margin-left: 0; }
+      .footer { flex-direction: column; gap: 8px; }
+      .role { font-size: 10px; }
+    }
+  </style>
+  <script src="theme.js"></script>
+</head>
+<body>
+  <main class="readme">
+    <section class="hero">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="../assets/last-train/platform.png">
+        <img class="hero-banner" src="../assets/last-train/platform.gif" alt="Поезд подходит к ночной станции. На перроне ждёт парень в тёмном пальто.">
+      </picture>
+      <div class="hero-copy">
+        <div class="hero-top">
+          <div>
+            <h1>kotysheff</h1>
+            <p class="role">QA-автоматизация <span>·</span> Python <span>·</span> CG/VFX</p>
+          </div>
+          <a class="telegram" href="https://t.me/kotysheff" aria-label="Telegram — @kotysheff">
+            <img src="../assets/last-train/personal.svg" width="127" height="40" alt="Telegram — @kotysheff">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <p class="lead">Привет! Меня зовут <strong>kotysheff</strong>. Изучаю программирование, в основном Java и Python. В свободное время занимаюсь компьютерной графикой: собираю что-то в Houdini, композю в Nuke и иногда монтирую видео.</p>
+    <p class="small">Потихоньку осваиваю новые технологии и пытаюсь воплощать идеи в небольших проектах. Один из основных сейчас — ScryX, инструмент для проверки рендеров.</p>
+
+    <section class="section">
+      <div class="section-head"><span class="num">01</span><h2>Сейчас</h2><span class="note">два текущих фокуса</span></div>
+      <div class="now-grid">
+        <article class="now-card">
+          <span class="kicker">Основной проект</span>
+          <h3>ScryX</h3>
+          <p>Просмотр CG/VFX-последовательностей и эксперименты с проверкой кадров. Python, PySide6, OpenImageIO, NumPy.</p>
+          <a class="link" href="https://github.com/kotysheff/ScryX">github.com/kotysheff/ScryX ↗</a>
+        </article>
+        <article class="now-card">
+          <span class="kicker">QA-практика</span>
+          <h3>Restful Booker</h3>
+          <p>Тестирование REST API: тест-дизайн, коллекции Postman, прогоны Newman и отчёт по дефектам.</p>
+          <a class="link" href="https://github.com/kotysheff/restful-booker-api-tests">github.com/kotysheff/restful-booker-api-tests ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="num">02</span><h2>Проекты</h2><span class="note">публичные репозитории</span></div>
+      <div class="cards">
+        <a class="card wide" href="https://github.com/kotysheff/ScryX"><img data-light="../assets/last-train/cards/ScryX-light.svg" data-dark="../assets/last-train/cards/ScryX-dark.svg" src="../assets/last-train/cards/ScryX-light.svg" alt="ScryX — прототип просмотра и проверки кадров"></a>
+        <a class="card" href="https://github.com/kotysheff/restful-booker-api-tests"><img data-light="../assets/last-train/cards/restful-booker-api-tests-light.svg" data-dark="../assets/last-train/cards/restful-booker-api-tests-dark.svg" src="../assets/last-train/cards/restful-booker-api-tests-light.svg" alt="Restful Booker — практика тестирования REST API"></a>
+        <a class="card" href="https://github.com/kotysheff/doc_validator"><img data-light="../assets/last-train/cards/doc_validator-light.svg" data-dark="../assets/last-train/cards/doc_validator-dark.svg" src="../assets/last-train/cards/doc_validator-light.svg" alt="DocValidator — утилита проверки папки по правилам"></a>
+        <a class="card" href="https://github.com/kotysheff/booking-bot"><img data-light="../assets/last-train/cards/booking-bot-light.svg" data-dark="../assets/last-train/cards/booking-bot-dark.svg" src="../assets/last-train/cards/booking-bot-light.svg" alt="Booking Bot — Telegram-бот для записи на услуги"></a>
+        <a class="card" href="https://github.com/kotysheff/travelwisebot"><img data-light="../assets/last-train/cards/travelwisebot-light.svg" data-dark="../assets/last-train/cards/travelwisebot-dark.svg" src="../assets/last-train/cards/travelwisebot-light.svg" alt="TravelWise — Telegram-бот для поездок и прогноза погоды"></a>
+        <a class="card" href="https://github.com/kotysheff/qt-3d-studio-orders"><img data-light="../assets/last-train/cards/qt-3d-studio-orders-light.svg" data-dark="../assets/last-train/cards/qt-3d-studio-orders-dark.svg" src="../assets/last-train/cards/qt-3d-studio-orders-light.svg" alt="3D Studio Orders — учебное приложение на C++ и Qt"></a>
+        <a class="card" href="https://github.com/kotysheff/loglens-cli"><img data-light="../assets/last-train/cards/loglens-cli-light.svg" data-dark="../assets/last-train/cards/loglens-cli-dark.svg" src="../assets/last-train/cards/loglens-cli-light.svg" alt="LogLens — модели логов, валидация и тесты"></a>
+      </div>
+      <ul class="project-list">
+        <li><span class="idx">01</span><span class="name">ScryX</span><span class="meta">прототип<br>Python / PySide6</span></li>
+        <li><span class="idx">02</span><span class="name">Restful Booker</span><span class="meta">QA-практика<br>Postman / Newman</span></li>
+        <li><span class="idx">03</span><span class="name">DocValidator</span><span class="meta">утилита<br>Python / pytest</span></li>
+        <li><span class="idx">04</span><span class="name">Booking Bot</span><span class="meta">Telegram-бот<br>aiogram</span></li>
+        <li><span class="idx">05</span><span class="name">TravelWise</span><span class="meta">Telegram-бот<br>aiogram</span></li>
+        <li><span class="idx">06</span><span class="name">3D Studio Orders</span><span class="meta">учебный<br>C++ / Qt</span></li>
+        <li><span class="idx">07</span><span class="name">LogLens</span><span class="meta">в разработке<br>Python / pytest</span></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><span class="num">03</span><h2>Инструменты</h2><span class="note">что использую и учу</span></div>
+      <div class="stack">
+        <div class="stack-group"><span class="label">QA и тесты</span><p>pytest<br>Postman<br>Newman<br>GitHub Actions</p></div>
+        <div class="stack-group"><span class="label">Разработка</span><p>Python<br>Java<br>C++ / Qt<br>aiogram</p></div>
+        <div class="stack-group"><span class="label">Данные</span><p>SQL<br>PostgreSQL<br>MySQL<br>SQLite</p></div>
+        <div class="stack-group"><span class="label">CG и инфраструктура</span><p>Houdini / Nuke<br>Git / Linux<br>Docker<br>NumPy</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="stat-strip">
+        <div class="stat"><b>7</b><span>публичных<br>проектов</span></div>
+        <div class="stat"><b>5</b><span>звёзд<br>проектов</span></div>
+        <div class="stat"><b>106</b><span>коммитов<br>за 12 месяцев</span></div>
+        <div class="langs"><span class="py">Python 80,5%</span><span>C++ 17,7%</span><span>QML 1,2%</span></div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>kotysheff · README</span>
+      <span><a href="https://t.me/kotysheff">Telegram</a> · <a href="https://github.com/kotysheff">GitHub</a></span>
+    </div>
+  </main>
+</body>
+</html>
